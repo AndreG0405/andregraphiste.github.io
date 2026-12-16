@@ -32,10 +32,9 @@ body {
 
 /* 4. Textes et titres */
 h1, h2 {
-  font-family: "DM Serif Display", Georgia, serif;
-  font-weight: normal;
-  line-height: 1.1;
-  margin: 0 0 20px;
+font-family: "ambicase-fatface", sans-serif;
+font-weight: 800;
+font-style: normal;
 }
 
 h1 { font-size: 32px; }
@@ -44,13 +43,27 @@ h2 { font-size: 44px; }
 h3 {
   font-size: 18px;
   margin: 24px 0 4px;
+  font-family: "ambicase-fatface", sans-serif;
+font-weight: 800;
+font-style: normal;
 }
 
 h4 {
   font-size: 18px;
   margin: 24px 0 8px;
+  font-family: "Arial Black", Arial, sans-serif;
 }
-
+p {
+  font-family: "Arial Black", Arial, sans-serif;
+  color:#3253a1
+}
+li {
+  font-family: "Arial Black", Arial, sans-serif;
+  color:#3253a1
+}
+.talent {
+  width: 207px;
+}
 img {
   display: block;
   max-width: 100%;
@@ -123,13 +136,13 @@ nav ul {
 
 .pied-page {
   background-color: #c5d9ff;
-  color: #ffffff;
+  color: #000000;
   padding: 24px 0;
   border-radius: 55px 55px 0px 0px;
 }
 
 .pied {
-  background-color: #3253a1;
+  background-color: #000000;
 
 
 }
@@ -175,6 +188,7 @@ nav ul {
 .pied-page p {
   margin: 0;
   font-weight: bold;
+  color: #000000;
 }
 
 .entete nav li {
@@ -272,6 +286,25 @@ font-style: normal;
   min-width: 0;
 }
 
+.col-4 {
+  flex: 1;
+  min-width: 0;
+}
+
+#a-propos .rangee {
+  gap: 96px;
+}
+
+@media (max-width: 800px) {
+  #a-propos .rangee {
+    gap: 24px;
+  }
+}
+@media (max-width: 800px) {
+  #a-propos .rangee {
+    gap: 24px;
+  }
+}
 
 .projet-images {
   padding: 24px;
@@ -305,10 +338,10 @@ font-style: normal;
 }
 .contact-colonnes {
   display: flex;
-  justify-content: space-between;   /* un groupe à gauche, l'autre à droite */
+  justify-content: space-between;
   gap: 80px;
   margin-left: 134px;
-  margin-right: 135px;              /* les réseaux à 135px du bord droit */
+  margin-right: 135px;
 }
 .liens-reseaux {
   display: flex;
@@ -319,14 +352,14 @@ font-style: normal;
 
 @media (max-width: 800px) {
   .contact-colonnes {
-    flex-direction: column;   /* sur téléphone : les groupes s'empilent */
+    flex-direction: column;
     gap: 0;
   }
 }
 @media (max-width: 800px) {
   .contact-reseaux {
     display: flex;
-    flex-direction: column;   /* sur téléphone : les groupes s'empilent */
+    flex-direction: column;
 
   }
 }
