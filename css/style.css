@@ -7,10 +7,16 @@
 * {
   box-sizing: border-box;
 }
-
+.logo {
+  width: 304px;
+  height: 68px;
+  margin-bottom: 0;
+  object-fit: contain;
+ 
+}
 body {
   margin: 0;
-  background-color: #8fafd0;
+  background-color: #c5d9ff;
   color: #172433;
   font-family: Arial, sans-serif;
   font-size: 18px;
@@ -51,6 +57,9 @@ img {
   height: auto;
   margin-bottom: 16px;
 }
+.projet:nth-of-type(1) .visuel-principal { margin: 0 auto 16px 0; }    /* à gauche */
+.projet:nth-of-type(2) .visuel-principal { margin: 0 0 16px auto; }           /* centrée */
+.projet:nth-of-type(3) .visuel-principal { margin: 0 0 16px auto; }    /* à droite */
 
 ul {
   padding-left: 24px;
@@ -70,21 +79,20 @@ li {
 /* 5. Espaces entre les parties, sans mise en colonnes */
 .entete .conteneur {
   display: flex;
-  justify-content: space-between; /* logo à gauche, nav à droite */
+  justify-content: space-between;
   align-items: center;
+  max-width: none;
+  margin: 0;
+  padding: 0 152px 0 125px;
 }
+
 .entete {
   background-color: #000000;
   color: #ffffff;
   padding: 24px 0;
   border-radius: 0px 0px 55px 55px;
-  display: flex;
-  gap: 88px;
-  list-style: none;
-  margin: 0;
-
-
 }
+
 
 .identite {
   font-size: 22px;
@@ -102,7 +110,7 @@ nav ul {
 .section {
   padding-top: 48px;
   padding-bottom: 48px;
-  border-bottom: 1px solid #75a6d2;
+  border-bottom: 1px solid #c5d9ff;
 }
 
 .projet {
@@ -114,14 +122,65 @@ nav ul {
 }
 
 .pied-page {
-  background-color: #214f78;
+  background-color: #c5d9ff;
   color: #ffffff;
   padding: 24px 0;
+  border-radius: 55px 55px 0px 0px;
+}
+
+.pied {
+  background-color: #3253a1;
+
+
+}
+.contact {
+  background-color: #264392;
+  color: #c5d9ff;
+  padding: 56px 0 120px; /* le bas laisse la place au footer */
+  border-radius: 55px 55px 0 0;
+}
+
+.contact h2,
+.contact a {
+  color: #c5d9ff;
+}
+
+.liens-contact {
+  list-style: none;
+  padding: 0;
+}
+
+.liens-contact li {
+  font-size: 22px;
+}
+
+.pied-page {
+  position: relative;
+  z-index: 1;
+  width: 40%;
+  min-height: 80px;
+  margin-top: -80px; /* le remonte par-dessus le contact */
+  display: flex;
+  align-items: center;
+  padding: 0 24px 0 40px;
+  background-color: #c5d9ff;
+  color: #000000;
+  border-radius: 0 55px 0 0;
+}
+
+.rangee {
+  display: flex;
+  gap: 20px;
+}
+.pied-page p {
+  margin: 0;
+  font-weight: bold;
 }
 
 .entete nav li {
   margin: 0 0 0 88px;
-  
+  font-size: 33.1pt;
+
 }
 
 
@@ -150,7 +209,7 @@ a:hover {
 }
 
 .entete a, .pied-page a {
-  color: #ffffff;
+  color: #c5d9ff;
 }
 
 .bouton {
@@ -172,12 +231,7 @@ a:hover {
   font-style: italic;
 }
 
-.logo { background-color: #ffffff00; 
-  padding: 0%;
-  width: 305px;
-  max-width: 100%;
-  height: auto;
- }
+
 
 @media (max-width: 700px) {
   .entete .conteneur {
@@ -200,4 +254,98 @@ a:hover {
   }
 }
 
+.entete nav li a {
+  font-size: 31px;
+  text-decoration: none;
+  font-family: "abolition", sans-serif;
+font-weight: 400;
+font-style: normal;
+}
+.rangee {
+  display: flex;
+  gap: 20px;
+  align-items: flex-start;
+}
 
+.col-6 {
+  flex: 1;
+  min-width: 0;
+}
+
+
+.projet-images {
+  padding: 24px;
+  border-radius: 20px;
+}
+.intro {
+  width: 632px;
+  font-size: 22px;
+  margin-bottom: 24px;
+}
+.a-propos {
+  font-size: 22px;
+  margin-bottom: 24px;
+
+}
+
+.apropos-haut {
+  display: flex;
+  align-items: center;
+  margin-bottom: 32px;
+}
+
+.moi {
+  flex: none;
+  width: 200px;
+  height: 200px;
+  object-fit: cover;
+  margin-bottom: 0;
+  margin-left: 134px;
+  margin-right: 24px
+}
+.contact-colonnes {
+  display: flex;
+  justify-content: space-between;   /* un groupe à gauche, l'autre à droite */
+  gap: 80px;
+  margin-left: 134px;
+  margin-right: 135px;              /* les réseaux à 135px du bord droit */
+}
+.liens-reseaux {
+  display: flex;
+  margin-bottom: 24px;
+  margin-right: 174px;
+}
+.tiktok {
+  width: 56px;
+  height: 56px;
+  margin-right: 24px;
+}
+
+@media (max-width: 800px) {
+  .contact-colonnes {
+    flex-direction: column;   /* sur téléphone : les groupes s'empilent */
+    gap: 0;
+  }
+}
+@media (max-width: 800px) {
+  .contact-reseaux {
+    display: flex;
+    flex-direction: column;   /* sur téléphone : les groupes s'empilent */
+
+  }
+}
+
+@media (max-width: 800px) {
+  .apropos-haut {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
+.projet:nth-of-type(odd) .projet-images  { background-color: #000000; }
+.projet:nth-of-type(even) .projet-images { background-color: #ffffff; }
+
+@media (max-width: 800px) {
+  .rangee {
+    flex-direction: column;
+  }
+}
