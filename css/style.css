@@ -311,7 +311,8 @@ font-style: normal;
   border-radius: 20px;
 }
 .intro {
-  width: 632px;
+  max-width: 632px;
+  width: 100%;
   font-size: 22px;
   margin-bottom: 24px;
 }
@@ -327,15 +328,7 @@ font-style: normal;
   margin-bottom: 32px;
 }
 
-.moi {
-  flex: none;
-  width: 200px;
-  height: 200px;
-  object-fit: cover;
-  margin-bottom: 0;
-  margin-left: 134px;
-  margin-right: 24px
-}
+
 .contact-colonnes {
   display: flex;
   justify-content: space-between;
@@ -376,5 +369,33 @@ font-style: normal;
 @media (max-width: 800px) {
   .rangee {
     flex-direction: column;
+  }
+}
+@media (max-width: 800px) {
+  .intro {
+    font-size: 18px;
+  }
+}
+
+.moi {
+  flex: none;
+  width: 200px;
+  max-width: 100%;
+  aspect-ratio: 1 / 1;
+  height: auto;
+  object-fit: cover;
+  margin-bottom: 0;
+  margin-left: 134px;
+  margin-right: 24px;
+}
+@media (max-width: 800px) {
+  .moi {
+    width: 160px;
+    margin-left: 0;
+    margin-right: 0;
+    margin-bottom: 16px;
+  }
+   #a-propos h2 {
+    font-size: 32px;
   }
 }
