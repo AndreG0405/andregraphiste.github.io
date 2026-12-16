@@ -315,11 +315,7 @@ font-style: normal;
   margin-bottom: 24px;
   margin-right: 174px;
 }
-.tiktok {
-  width: 56px;
-  height: 56px;
-  margin-right: 24px;
-}
+
 
 @media (max-width: 800px) {
   .contact-colonnes {
